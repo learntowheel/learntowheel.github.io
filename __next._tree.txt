@@ -6,4 +6,4 @@
 :HL["/_next/static/chunks/0wuuihl08mec0.css","style"]
 :HL["/images/buyer-line-art.jpg","image"]
 :HL["/images/seller-line-art-v5.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"hq5baMXC8_P_BtH9Slmq8"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"hvjysJ3Gfkc5StUHMwje3"}
