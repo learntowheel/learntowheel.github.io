@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="32" height="32" fill="none">
+  <g transform="translate(8.75, 14)">
+    <!-- Bottom coin -->
+    <g>
+      <path d="M 31.25 161 L 31.25 188 A 114 60.75 0 0 0 259.25 188 L 259.25 161 Z" fill="#C7922B" stroke="#9B6C1C" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="245.9" y1="189.5" x2="245.9" y2="216.5" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="180.5" y1="218.8" x2="180.5" y2="245.8" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="98.9" y1="216.5" x2="98.9" y2="243.5" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="44.6" y1="189.5" x2="44.6" y2="216.5" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <ellipse cx="145.25" cy="161" rx="114" ry="60.75" fill="#E7B94F" stroke="#9B6C1C" stroke-width="8"/>
+    </g>
+    <!-- Middle coin -->
+    <g>
+      <path d="M 3.25 112.5 L 3.25 139.5 A 114 60.75 0 0 0 231.25 139.5 L 231.25 112.5 Z" fill="#C7922B" stroke="#9B6C1C" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="217.9" y1="141.0" x2="217.9" y2="168.0" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="152.5" y1="170.3" x2="152.5" y2="197.3" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="70.9" y1="168.0" x2="70.9" y2="195.0" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="16.6" y1="141.0" x2="16.6" y2="168.0" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <ellipse cx="117.25" cy="112.5" rx="114" ry="60.75" fill="#E7B94F" stroke="#9B6C1C" stroke-width="8"/>
+    </g>
+    <!-- Top coin -->
+    <g>
+      <path d="M 29.25 64 L 29.25 91 A 114 60.75 0 0 0 257.25 91 L 257.25 64 Z" fill="#C7922B" stroke="#9B6C1C" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="243.9" y1="92.5" x2="243.9" y2="119.5" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="178.5" y1="121.8" x2="178.5" y2="148.8" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="96.9" y1="119.5" x2="96.9" y2="146.5" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="42.6" y1="92.5" x2="42.6" y2="119.5" stroke="#9B6C1C" stroke-width="5.5" stroke-linecap="round"/>
+      <ellipse cx="143.25" cy="64" rx="114" ry="60.75" fill="#E7B94F" stroke="#9B6C1C" stroke-width="8"/>
+      <ellipse cx="143.25" cy="64" rx="95.76" ry="49.82" fill="none" stroke="#9B6C1C" stroke-width="4.5" opacity="0.9"/>
+      <g transform="translate(143.25, 64) scale(1, 0.533)">
+        <path d="M -71.13 -20.40 A 74 74 0 0 1 67.60 -30.10" fill="none" stroke="#9B6C1C" stroke-width="11" stroke-linecap="round"/>
+        <polygon points="72.84,-18.33 79.93,-35.59 55.27,-24.61" fill="#9B6C1C" stroke="#9B6C1C" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M 71.13 20.40 A 74 74 0 0 1 -67.60 30.10" fill="none" stroke="#9B6C1C" stroke-width="11" stroke-linecap="round"/>
+        <polygon points="-72.84,18.33 -79.93,35.59 -55.27,24.61" fill="#9B6C1C" stroke="#9B6C1C" stroke-width="2" stroke-linejoin="round"/>
+        <polyline points="-44,14 -21,-18 -2,11 19,-22 36,-3 46,-15" fill="none" stroke="#6B8E58" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
