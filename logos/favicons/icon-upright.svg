@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 296" width="32" height="32" fill="none" role="img" aria-label="Learn to Wheel Upright Coin Icon">
+  <defs>
+    <clipPath id="back-rim-icon"><circle cx="126" cy="126" r="122.75"/></clipPath>
+    <clipPath id="inner-dish-icon"><circle cx="155" cy="126" r="104.5"/></clipPath>
+  </defs>
+  <g transform="translate(7.5, 22)">
+    <circle cx="126" cy="126" r="122.75" fill="#C7922B"/>
+    <g clip-path="url(#back-rim-icon)">
+      <line x1="76.9" y1="236.3" x2="108.9" y2="236.3" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="60.2" y1="227.3" x2="92.2" y2="227.3" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="45.2" y1="215.7" x2="77.2" y2="215.7" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="32.2" y1="202.0" x2="64.2" y2="202.0" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="21.4" y1="186.4" x2="53.4" y2="186.4" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="13.2" y1="169.3" x2="45.2" y2="169.3" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="7.9" y1="151.1" x2="39.9" y2="151.1" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="5.4" y1="132.3" x2="37.4" y2="132.3" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="5.9" y1="113.4" x2="37.9" y2="113.4" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="9.4" y1="94.8" x2="41.4" y2="94.8" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="15.7" y1="76.9" x2="47.7" y2="76.9" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="24.7" y1="60.3" x2="56.7" y2="60.3" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="36.2" y1="45.3" x2="68.2" y2="45.3" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="50.0" y1="32.2" x2="82.0" y2="32.2" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      <line x1="65.6" y1="21.4" x2="97.6" y2="21.4" stroke="#9B6C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+    </g>
+    <circle cx="126" cy="126" r="122.75" fill="none" stroke="#9B6C1C" stroke-width="6.5"/>
+    <circle cx="155" cy="126" r="122.75" fill="#E7B94F" stroke="#9B6C1C" stroke-width="6.5"/>
+    <circle cx="155" cy="126" r="104.5" fill="#CF9A34"/>
+    <circle cx="167.5" cy="130.5" r="103" fill="#E7B94F" clip-path="url(#inner-dish-icon)"/>
+    <circle cx="155" cy="126" r="104.5" fill="none" stroke="#9B6C1C" stroke-width="4.8"/>
+    <g transform="translate(155, 126)">
+      <path d="M -74.18 -24.10 A 78 78 0 0 1 71.26 -31.73" fill="none" stroke="#9B6C1C" stroke-width="9.2" stroke-linecap="round"/>
+      <polygon points="76.27,-20.47 83.14,-36.56 59.37,-26.89" fill="#9B6C1C" stroke="#9B6C1C" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M 74.18 24.10 A 78 78 0 0 1 -71.26 31.73" fill="none" stroke="#9B6C1C" stroke-width="9.2" stroke-linecap="round"/>
+      <polygon points="-76.27,20.47 -83.14,36.56 -59.37,26.89" fill="#9B6C1C" stroke="#9B6C1C" stroke-width="1.5" stroke-linejoin="round"/>
+      <polyline points="-46,14 -22,-20 -2,13 20,-24 38,-3 48,-16" fill="none" stroke="#6B8E58" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
