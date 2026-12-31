@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Back bob hair mass -->
+  <path
+    d="M31 58 C26 68 25 79 31 85 C37 89 45 86 49 83 L74 83 C80 86 87 88 91 82 C95 76 92 65 87 56 C88 37 78 20 59 20 C40 20 30 35 31 58 Z"
+    fill="#634231"
+    stroke="#4A2F21"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Shoulders & Sage Green crewneck shirt -->
+  <path
+    d="M17 122 C19 98 34 88 49 87 L71 87 C86 88 101 98 103 122 Z"
+    fill="#A3C4A3"
+    stroke="#4D734D"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Flat cel shadow on left shoulder -->
+  <path
+    d="M19 120 C21 101 33 92 46 89.5 L42 97 C34 103 31 111 30 120 Z"
+    fill="#83A883"
+  />
+  <!-- Sleeve seam lines -->
+  <path
+    d="M35 108 L33 120 M86 108 L88 120"
+    stroke="#4D734D"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <!-- Smooth crewneck collar band (flush with shoulder line) -->
+  <path
+    d="M47 87.5 C52 98 68 98 73 87.5"
+    stroke="#4D734D"
+    stroke-width="7.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M47 87.5 C52 98 68 98 73 87.5"
+    stroke="#B8D5B8"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+
+  <!-- Neck -->
+  <path
+    d="M51.5 75 L51.5 89.5 C55 94 65 94 68.5 89.5 L68.5 75 Z"
+    fill="#F6D6BA"
+    stroke="#6E4934"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Neck cel shadow under chin -->
+  <path
+    d="M53 76 C56 83 64 84 67 79 L67 75 L53 75 Z"
+    fill="#E2B692"
+  />
+
+  <!-- Left bob lock falling cleanly behind ear -->
+  <path
+    d="M34 55 C29 66 29 77 35 83 C39 86 44 84 46 80 C42 75 41 68 41 62 Z"
+    fill="#7D5640"
+    stroke="#4A2F21"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Left ear (cleanly in front of back bob lock) -->
+  <path
+    d="M42.5 53 C36.5 53 35.5 62 40.5 65 C42.2 65.8 43.8 65 44.5 63"
+    fill="#F6D6BA"
+    stroke="#6E4934"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M40.8 57.5 C39.4 58.6 39.8 61 41.8 61.5"
+    stroke="#6E4934"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Face shape (warm three-quarter oval facing slightly right) -->
+  <path
+    d="M42.5 46 C42.5 33 50.5 27 62 27 C74 27 81 36 81 51 C81 67 73 79 62 79 C50 79 42.5 68 42.5 54 Z"
+    fill="#F6D6BA"
+    stroke="#6E4934"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle flat left-side face contour shadow -->
+  <path
+    d="M44 53 C44.5 66 51.5 76.5 61 77.5 C53 75 48.8 65 48.3 53 C48.3 45 49.8 39 52 35 C47 38 44 44.5 44 53 Z"
+    fill="#EAC2A0"
+  />
+
+  <!-- Soft rosy cheeks -->
+  <ellipse cx="53.5" cy="61.5" rx="4.2" ry="2.3" fill="#F0A596" opacity="0.52" />
+  <ellipse cx="74.5" cy="61" rx="3.8" ry="2.1" fill="#F0A596" opacity="0.52" />
+
+  <!-- Eyebrows -->
+  <path
+    d="M52.8 48.5 C55.2 46.8 58.2 46.8 60.2 48"
+    stroke="#5A3927"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M68.5 48 C70.6 46.8 73.5 46.9 75.5 48.4"
+    stroke="#5A3927"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+
+  <!-- Eyes -->
+  <ellipse cx="57" cy="54.2" rx="2.5" ry="3.1" fill="#4A2F21" />
+  <circle cx="57.9" cy="53" r="0.9" fill="#FFF8EE" />
+  <ellipse cx="71.6" cy="54.2" rx="2.5" ry="3.1" fill="#4A2F21" />
+  <circle cx="72.5" cy="53" r="0.9" fill="#FFF8EE" />
+
+  <!-- Cute gentle nose -->
+  <path
+    d="M65.8 55.5 C67 58.2 67 60.3 64.8 61.2"
+    stroke="#6E4934"
+    stroke-width="2.3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Warm smile -->
+  <path
+    d="M58.5 66.8 C61.5 70 67 70 69.8 66.6"
+    stroke="#6E4934"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Front bob hair & soft side-swept bangs -->
+  <path
+    d="M35 55 C32 38 40 20 60 20 C78 20 88 33 87 54 C87 66 91 75 88 81 C85 84 80 84 78 81 C81 74 82 62 81 49 C80 40 76 34 69 32 C66 39 59 44 50 45 C47 45.5 44 47.5 42.5 52 C40.5 51.5 37 52 35 55 Z"
+    fill="#7D5640"
+    stroke="#4A2F21"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Soft parted bang wisp -->
+  <path
+    d="M65 30 C64 36.5 59 41.5 53 43.2"
+    stroke="#4A2F21"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <!-- Flat cel highlight tuft on crown -->
+  <path
+    d="M47 28 C53.5 24.2 64 24.2 70.5 28.5 C64 28.2 54.5 28.4 47 31 Z"
+    fill="#986D54"
+  />
+</svg>

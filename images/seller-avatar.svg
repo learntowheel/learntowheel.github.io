@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Shoulders & Coral-Peach crewneck shirt -->
+  <path
+    d="M15 122 C17 97 33 87 49 86.5 L71 86.5 C87 87 103 97 105 122 Z"
+    fill="#F5A994"
+    stroke="#A64E38"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Flat cel shadow on right shoulder -->
+  <path
+    d="M103 120 C101 100 88 91 75 88.5 L79 96 C87 102 90 110 91 120 Z"
+    fill="#DC866F"
+  />
+  <!-- Sleeve seam lines -->
+  <path
+    d="M34 108 L32 120 M86 108 L88 120"
+    stroke="#A64E38"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <!-- Smooth crewneck collar band (flush with shoulder line) -->
+  <path
+    d="M46 87 C51.5 98 68.5 98 74 87"
+    stroke="#A64E38"
+    stroke-width="7.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M46 87 C51.5 98 68.5 98 74 87"
+    stroke="#FAC1B1"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+
+  <!-- Neck -->
+  <path
+    d="M50.5 74.5 L50.5 89 C54 93.5 66 93.5 69.5 89 L69.5 74.5 Z"
+    fill="#EBC29F"
+    stroke="#694530"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Neck cel shadow under chin -->
+  <path
+    d="M52 75.5 C55.5 82.5 64 83.5 68 78 L68 74.5 L52 74.5 Z"
+    fill="#D4A37C"
+  />
+
+  <!-- Right ear (viewer's right, facing slightly left toward Buyer) -->
+  <path
+    d="M78 52 C84 52 85 61 80 64.5 C78.2 65.5 76.5 64.5 75.8 62.5"
+    fill="#EBC29F"
+    stroke="#694530"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M79.6 56.5 C81 57.5 80.6 60 78.6 60.5"
+    stroke="#694530"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Face shape (warm three-quarter oval facing slightly left) -->
+  <path
+    d="M77.5 44 C77.5 32 70 26 58 26 C46 26 39 35 39 50 C39 66 47 79 59 79 C71 79 77.5 68 77.5 53 Z"
+    fill="#EBC29F"
+    stroke="#694530"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle flat right-side jaw contour shadow -->
+  <path
+    d="M76 52 C75.5 65.5 69 76.5 59.5 77.5 C67.2 74.5 71 64.5 71.5 52 C71.5 44.5 70 39 67.5 35 C73 38 76 44 76 52 Z"
+    fill="#DCAD88"
+  />
+
+  <!-- Subtle chin goatee matching original seller avatar -->
+  <path
+    d="M49.8 74.4 C53.2 79 60.8 79.2 64.2 75.5 C61.6 76.4 53.8 76.2 49.8 74.4 Z"
+    fill="#2F2D30"
+    stroke="#1D1B1E"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Soft warm cheeks -->
+  <ellipse cx="45.5" cy="60.5" rx="3.8" ry="2.1" fill="#E89A8A" opacity="0.4" />
+  <ellipse cx="66.5" cy="61" rx="4.1" ry="2.3" fill="#E89A8A" opacity="0.4" />
+
+  <!-- Eyebrows -->
+  <path
+    d="M44.5 47.2 C46.8 45.6 50 45.5 52 46.8"
+    stroke="#1D1B1E"
+    stroke-width="2.7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M59.5 46.8 C61.8 45.4 65.2 45.6 67.5 47.2"
+    stroke="#1D1B1E"
+    stroke-width="2.7"
+    stroke-linecap="round"
+  />
+
+  <!-- Eyes -->
+  <ellipse cx="48.5" cy="53.5" rx="2.5" ry="3.1" fill="#1D1B1E" />
+  <circle cx="49.4" cy="52.3" r="0.9" fill="#FFF8EE" />
+  <ellipse cx="63.2" cy="53.5" rx="2.5" ry="3.1" fill="#1D1B1E" />
+  <circle cx="64.1" cy="52.3" r="0.9" fill="#FFF8EE" />
+
+  <!-- Nose -->
+  <path
+    d="M54.2 54.8 C53 57.6 53 59.8 55.2 60.8"
+    stroke="#694530"
+    stroke-width="2.3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Friendly smile -->
+  <path
+    d="M50.5 66.2 C53.4 69.2 58.6 69.2 61.5 66.2"
+    stroke="#694530"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Short textured swept hair (matching original seller's casual tousled crop) -->
+  <path
+    d="M39 45 C36.5 39 37 32 41 27 C40 25 42 22 47 22 C51 18 59 17.5 66 20 C72 19.5 79 23.5 82 30.5 C85 37 83.5 46 79 53 C77.5 53 76 51.5 75.5 48.5 C75 43.5 73 39.5 69.5 37.5 C64 35.5 56 35 49 36 C44 37 41 40 39 45 Z"
+    fill="#2F2D30"
+    stroke="#1D1B1E"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Soft hair texture accent lines -->
+  <path
+    d="M47 29.5 C53 26.5 62 26.5 68 29.5"
+    stroke="#4B474D"
+    stroke-width="3.4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M52 24 C56 22.5 61 22.5 65 24"
+    stroke="#1D1B1E"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+</svg>
